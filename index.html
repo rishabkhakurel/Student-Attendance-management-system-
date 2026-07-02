@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Attendance</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Student Attendance ✅ <span id="server-status" style="font-size:12px; margin-left:12px; color:#6b7280">Checking...</span></h1>
+      <p>Attendance Management System</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Add Student</h2>
+        <form id="add-student-form">
+          <input id="student-name" placeholder="Student name" required />
+          <button type="submit">Add</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Mark Attendance (Today)</h2>
+        <div id="students-list">Loading students...</div>
+      </section>
+
+      <section class="card">
+        <h2>View Attendance by Date</h2>
+        <div class="row">
+          <input type="date" id="view-date" />
+          <button id="view-button">View</button>
+          <button id="export-button">Export CSV</button>
+        </div>
+        <div id="attendance-table">Select a date and click View</div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Rishab Khakurel & Swayam Ghimire</p>
+    </footer>
+  </div>
+  <script src="style.js"></script>
+</body>
+</html>
